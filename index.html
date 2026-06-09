@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="ficrlogo.jpg">
+    <title>FICR - Sistema de Achados e Perdidos</title>
+    <link rel="stylesheet" href="Style.css">
+    <form action="salvar.php" method="POST"></form>
+</head>
+<body>
+
+    <h1>Sistema de Achados e Perdidos</h1>
+
+   <center><h2>Cadastrar Objeto</h2></center>
+
+    <form>
+        <label>Nome do Objeto:</label><br>
+        <input type="text" name="nome"><br><br>
+
+        <label>Categoria:</label><br>
+        <select name="categoria">
+            <option>Celular</option>
+            <option>Chave</option>
+            <option>Carteira</option>
+            <option>Documento</option>
+            <option>Material Escolar</option>
+            <option>Outros</option>
+        </select><br><br>
+
+        <label>Descrição:</label><br>
+        <textarea name="descricao"></textarea><br><br>
+
+        <label>Local:</label><br>
+        <input type="text" name="local"><br><br>
+
+        <label>Contato:</label><br>
+        <input type="text" name="contato"><br><br>
+
+        <label>Tipo:</label><br>
+        <input type="radio" name="tipo" value="Perdido"> Perdido
+        <input type="radio" name="tipo" value="Encontrado"> Encontrado
+        <br><br>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <hr>
+
+    <h2>Objetos Registrados</h2>
+
+    <table border="1">
+        <tr>
+            <th>Objeto</th>
+            <th>Categoria</th>
+            <th>Local</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Chave de carro</td>
+            <td>Chave</td>
+            <td>Biblioteca</td>
+            <td>Encontrado</td>
+        </tr>
+    </table>
+<footer>
+    Sistema Achados e Perdidos © 2026
+    <p>Total de objetos cadastrados:
+        <span id="totalObjetos">0</span>
+    </p>
+</footer>
+</body>
+</html>
